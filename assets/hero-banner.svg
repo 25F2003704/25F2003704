@@ -1,13 +1,13 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 260" width="100%" height="260" role="img" aria-label="Suraj Kumar Singh - IIT Madras BS in Data Science, ML and Full-Stack Developer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 290" width="100%" height="290" role="img" aria-label="Suraj Kumar Singh - IIT Madras BS in Data Science, ML and Full-Stack Developer">
   <defs>
     <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#07090F"/>
       <stop offset="55%" stop-color="#0E121D"/>
       <stop offset="100%" stop-color="#1E0916"/>
     </linearGradient>
-    <radialGradient id="sunGlow" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="#FF2E63" stop-opacity="0.42"/>
-      <stop offset="60%" stop-color="#FF2E63" stop-opacity="0.12"/>
+    <radialGradient id="sunGlow" cx="50%" cy="46%" r="50%">
+      <stop offset="0%" stop-color="#FF2E63" stop-opacity="0.40"/>
+      <stop offset="60%" stop-color="#FF2E63" stop-opacity="0.11"/>
       <stop offset="100%" stop-color="#FF2E63" stop-opacity="0"/>
     </radialGradient>
     <linearGradient id="neonBeam" x1="0%" y1="0%" x2="100%" y2="0%">
@@ -22,8 +22,16 @@
       <stop offset="55%" stop-color="#F8FAFC"/>
       <stop offset="100%" stop-color="#E2E8F0"/>
     </linearGradient>
+    <linearGradient id="pillBorder" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00F5D4" stop-opacity="0.65"/>
+      <stop offset="50%" stop-color="#FF2E63" stop-opacity="0.75"/>
+      <stop offset="100%" stop-color="#00F5D4" stop-opacity="0.65"/>
+    </linearGradient>
     <clipPath id="cardClip">
-      <rect x="0" y="0" width="1200" height="260" rx="14"/>
+      <rect x="0" y="0" width="1200" height="290" rx="14"/>
+    </clipPath>
+    <clipPath id="pillClip">
+      <rect x="130" y="152" width="940" height="44" rx="10"/>
     </clipPath>
   </defs>
 
@@ -47,29 +55,58 @@
     }
     .subtitle {
       font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
-      font-size: 15px;
+      font-size: 14px;
       font-weight: 600;
       letter-spacing: 2px;
       fill: #CBD5E1;
     }
+    .code-lang {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 13px;
+      font-weight: 700;
+      fill: #FF2E63;
+    }
+    .code-line {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 14px;
+      font-weight: 600;
+      fill: #E2E8F0;
+    }
+    .code-str { fill: #00F5D4; }
+    .code-kw { fill: #FF2E63; }
     .pulse-ring {
       fill: none;
       stroke: #FF2E63;
       stroke-width: 1.5;
-      transform-origin: 600px 130px;
+      transform-origin: 600px 136px;
       animation: ringPulse 5s ease-in-out infinite;
     }
     .scan-beam {
       animation: beamSlide 4.5s ease-in-out infinite;
     }
-    .spark {
-      animation: floatSpark 5s ease-in-out infinite;
-    }
-    .spark-2 {
-      animation: floatSpark 6.5s ease-in-out infinite 1.4s;
-    }
-    .spark-3 {
-      animation: floatSpark 5.8s ease-in-out infinite 2.6s;
+    .spark { animation: floatSpark 5s ease-in-out infinite; }
+    .spark-2 { animation: floatSpark 6.5s ease-in-out infinite 1.4s; }
+    .spark-3 { animation: floatSpark 5.8s ease-in-out infinite 2.6s; }
+
+    /* 10-slot sequential ticker over 30s (3s per snippet) */
+    .slot { opacity: 0; animation: slotCycle 30s ease-in-out infinite; }
+    .s1  { animation-delay: 0s; }
+    .s2  { animation-delay: 3s; }
+    .s3  { animation-delay: 6s; }
+    .s4  { animation-delay: 9s; }
+    .s5  { animation-delay: 12s; }
+    .s6  { animation-delay: 15s; }
+    .s7  { animation-delay: 18s; }
+    .s8  { animation-delay: 21s; }
+    .s9  { animation-delay: 24s; }
+    .s10 { animation-delay: 27s; }
+
+    @keyframes slotCycle {
+      0%     { opacity: 0; transform: translateY(8px); }
+      2%     { opacity: 1; transform: translateY(0px); }
+      8.5%   { opacity: 1; transform: translateY(0px); }
+      10.5%  { opacity: 0; transform: translateY(-8px); }
+      100%   { opacity: 0; transform: translateY(-8px); }
     }
     @keyframes ringPulse {
       0%, 100% { opacity: 0.25; transform: scale(0.97); }
@@ -88,59 +125,96 @@
 
   <g clip-path="url(#cardClip)">
     <!-- Base Background -->
-    <rect width="1200" height="260" fill="url(#bgGrad)"/>
+    <rect width="1200" height="290" fill="url(#bgGrad)"/>
 
     <!-- Minimalist Cyber Grid -->
     <g>
-      <line x1="0" y1="52" x2="1200" y2="52" class="grid-line"/>
-      <line x1="0" y1="104" x2="1200" y2="104" class="grid-line"/>
-      <line x1="0" y1="156" x2="1200" y2="156" class="grid-line"/>
-      <line x1="0" y1="208" x2="1200" y2="208" class="grid-line"/>
-      <line x1="150" y1="0" x2="150" y2="260" class="grid-line"/>
-      <line x1="300" y1="0" x2="300" y2="260" class="grid-line"/>
-      <line x1="450" y1="0" x2="450" y2="260" class="grid-line"/>
-      <line x1="600" y1="0" x2="600" y2="260" class="grid-line"/>
-      <line x1="750" y1="0" x2="750" y2="260" class="grid-line"/>
-      <line x1="900" y1="0" x2="900" y2="260" class="grid-line"/>
-      <line x1="1050" y1="0" x2="1050" y2="260" class="grid-line"/>
+      <line x1="0" y1="58" x2="1200" y2="58" class="grid-line"/>
+      <line x1="0" y1="116" x2="1200" y2="116" class="grid-line"/>
+      <line x1="0" y1="174" x2="1200" y2="174" class="grid-line"/>
+      <line x1="0" y1="232" x2="1200" y2="232" class="grid-line"/>
+      <line x1="150" y1="0" x2="150" y2="290" class="grid-line"/>
+      <line x1="300" y1="0" x2="300" y2="290" class="grid-line"/>
+      <line x1="450" y1="0" x2="450" y2="290" class="grid-line"/>
+      <line x1="600" y1="0" x2="600" y2="290" class="grid-line"/>
+      <line x1="750" y1="0" x2="750" y2="290" class="grid-line"/>
+      <line x1="900" y1="0" x2="900" y2="290" class="grid-line"/>
+      <line x1="1050" y1="0" x2="1050" y2="290" class="grid-line"/>
     </g>
 
     <!-- Japanese Minimalist Sun Disc & Pulse Ring -->
-    <circle cx="600" cy="130" r="145" fill="url(#sunGlow)"/>
-    <circle cx="600" cy="130" r="88" fill="#FF2E63" fill-opacity="0.10" stroke="#FF2E63" stroke-opacity="0.45" stroke-width="1.5"/>
-    <circle cx="600" cy="130" r="106" class="pulse-ring" stroke-dasharray="10 8"/>
+    <circle cx="600" cy="136" r="150" fill="url(#sunGlow)"/>
+    <circle cx="600" cy="136" r="92" fill="#FF2E63" fill-opacity="0.10" stroke="#FF2E63" stroke-opacity="0.45" stroke-width="1.5"/>
+    <circle cx="600" cy="136" r="110" class="pulse-ring" stroke-dasharray="10 8"/>
 
     <!-- Diagonal Minimalist Katana Slash Accent -->
-    <line x1="160" y1="228" x2="1040" y2="32" stroke="#FF2E63" stroke-opacity="0.22" stroke-width="1.5"/>
-    <line x1="210" y1="228" x2="1090" y2="32" stroke="#00F5D4" stroke-opacity="0.16" stroke-width="1"/>
+    <line x1="160" y1="254" x2="1040" y2="34" stroke="#FF2E63" stroke-opacity="0.22" stroke-width="1.5"/>
+    <line x1="210" y1="254" x2="1090" y2="34" stroke="#00F5D4" stroke-opacity="0.16" stroke-width="1"/>
 
     <!-- Anime UI Corner HUD Brackets -->
     <polyline points="24,54 24,24 64,24" class="hud-bracket"/>
     <polyline points="1136,24 1176,24 1176,54" class="hud-bracket"/>
-    <polyline points="24,206 24,236 64,236" class="hud-bracket"/>
-    <polyline points="1136,236 1176,236 1176,206" class="hud-bracket"/>
+    <polyline points="24,236 24,266 64,266" class="hud-bracket"/>
+    <polyline points="1136,266 1176,266 1176,236" class="hud-bracket"/>
 
     <!-- Side UI Status Ticks -->
-    <line x1="42" y1="86" x2="42" y2="174" class="hud-accent"/>
-    <line x1="1158" y1="86" x2="1158" y2="174" class="hud-accent"/>
-    <rect x="38" y="124" width="8" height="12" fill="#00F5D4" opacity="0.8"/>
-    <rect x="1154" y="124" width="8" height="12" fill="#FF2E63" opacity="0.8"/>
+    <line x1="42" y1="92" x2="42" y2="198" class="hud-accent"/>
+    <line x1="1158" y1="92" x2="1158" y2="198" class="hud-accent"/>
+    <rect x="38" y="139" width="8" height="12" fill="#00F5D4" opacity="0.8"/>
+    <rect x="1154" y="139" width="8" height="12" fill="#FF2E63" opacity="0.8"/>
 
     <!-- Floating Ambient Particles -->
-    <circle cx="240" cy="195" r="2.5" fill="#00F5D4" class="spark"/>
-    <circle cx="385" cy="210" r="2" fill="#FF2E63" class="spark-2"/>
-    <circle cx="815" cy="205" r="2.5" fill="#00F5D4" class="spark-3"/>
-    <circle cx="960" cy="190" r="2" fill="#FF2E63" class="spark"/>
+    <circle cx="240" cy="220" r="2.5" fill="#00F5D4" class="spark"/>
+    <circle cx="385" cy="235" r="2" fill="#FF2E63" class="spark-2"/>
+    <circle cx="815" cy="230" r="2.5" fill="#00F5D4" class="spark-3"/>
+    <circle cx="960" cy="215" r="2" fill="#FF2E63" class="spark"/>
 
-    <!-- Typography -->
-    <text x="600" y="76" text-anchor="middle" class="kicker">// IIT MADRAS BS IN DATA SCIENCE &amp; APPLICATIONS</text>
-    <text x="600" y="138" text-anchor="middle" class="title">SURAJ KUMAR SINGH</text>
-    <text x="600" y="182" text-anchor="middle" class="subtitle">MACHINE LEARNING  •  DATA SCIENCE  •  BACKEND &amp; FULL-STACK</text>
+    <!-- Top Title -->
+    <text x="600" y="66" text-anchor="middle" class="kicker">// IIT MADRAS BS IN DATA SCIENCE &amp; APPLICATIONS</text>
+    <text x="600" y="124" text-anchor="middle" class="title">SURAJ KUMAR SINGH</text>
+
+    <!-- Animated Multi-Language / Tech-Stack Code Ticker -->
+    <rect x="130" y="152" width="940" height="44" rx="10" fill="#070A11" fill-opacity="0.86" stroke="url(#pillBorder)" stroke-width="1.2"/>
+    <g clip-path="url(#pillClip)">
+      <g class="slot s1">
+        <text x="600" y="179" text-anchor="middle" class="code-line"><tspan class="code-lang">[Python] </tspan>print(<tspan class="code-str">"Suraj Kumar Singh"</tspan>)</text>
+      </g>
+      <g class="slot s2">
+        <text x="600" y="179" text-anchor="middle" class="code-line"><tspan class="code-lang">[SQL] </tspan><tspan class="code-kw">SELECT</tspan> * <tspan class="code-kw">FROM</tspan> developers <tspan class="code-kw">WHERE</tspan> name = <tspan class="code-str">'Suraj Kumar Singh'</tspan>;</text>
+      </g>
+      <g class="slot s3">
+        <text x="600" y="179" text-anchor="middle" class="code-line"><tspan class="code-lang">[JavaScript] </tspan>console.log(<tspan class="code-str">"Suraj Kumar Singh"</tspan>);</text>
+      </g>
+      <g class="slot s4">
+        <text x="600" y="179" text-anchor="middle" class="code-line"><tspan class="code-lang">[Java] </tspan><tspan class="code-kw">public static void</tspan> main(String[] args) { System.out.println(<tspan class="code-str">"Suraj Kumar Singh"</tspan>); }</text>
+      </g>
+      <g class="slot s5">
+        <text x="600" y="179" text-anchor="middle" class="code-line"><tspan class="code-lang">[HTML] </tspan><tspan class="code-kw">&lt;h1&gt;</tspan><tspan class="code-str">Suraj Kumar Singh</tspan><tspan class="code-kw">&lt;/h1&gt;</tspan></text>
+      </g>
+      <g class="slot s6">
+        <text x="600" y="179" text-anchor="middle" class="code-line"><tspan class="code-lang">[SQLAlchemy] </tspan>Developer.query.filter_by(name=<tspan class="code-str">"Suraj Kumar Singh"</tspan>).first()</text>
+      </g>
+      <g class="slot s7">
+        <text x="600" y="179" text-anchor="middle" class="code-line"><tspan class="code-lang">[Flask] </tspan>@app.route(<tspan class="code-str">"/suraj"</tspan>) <tspan class="code-kw">def</tspan> profile(): <tspan class="code-kw">return</tspan> jsonify(dev=<tspan class="code-str">"Suraj Kumar Singh"</tspan>)</text>
+      </g>
+      <g class="slot s8">
+        <text x="600" y="179" text-anchor="middle" class="code-line"><tspan class="code-lang">[Vue.js] </tspan><tspan class="code-kw">const</tspan> developer = ref(<tspan class="code-str">"Suraj Kumar Singh"</tspan>);</text>
+      </g>
+      <g class="slot s9">
+        <text x="600" y="179" text-anchor="middle" class="code-line"><tspan class="code-lang">[Redis &amp; Celery] </tspan>redis.set(<tspan class="code-str">"dev:active"</tspan>, <tspan class="code-str">"Suraj Kumar Singh"</tspan>); export_async.delay()</text>
+      </g>
+      <g class="slot s10">
+        <text x="600" y="179" text-anchor="middle" class="code-line"><tspan class="code-lang">[Scikit-learn] </tspan>pipeline.fit(X_train, y_train)  # author: <tspan class="code-str">Suraj Kumar Singh</tspan></text>
+      </g>
+    </g>
+
+    <!-- Bottom Subtitle -->
+    <text x="600" y="232" text-anchor="middle" class="subtitle">MACHINE LEARNING  •  DATA SCIENCE  •  BACKEND &amp; FULL-STACK</text>
 
     <!-- Glowing Bottom Horizon Beam -->
-    <rect x="80" y="232" width="1040" height="2.5" fill="url(#neonBeam)" class="scan-beam"/>
+    <rect x="80" y="260" width="1040" height="2.5" fill="url(#neonBeam)" class="scan-beam"/>
 
     <!-- Outer Border -->
-    <rect x="1" y="1" width="1198" height="258" rx="14" fill="none" stroke="#FF2E63" stroke-opacity="0.35" stroke-width="1.5"/>
+    <rect x="1" y="1" width="1198" height="288" rx="14" fill="none" stroke="#FF2E63" stroke-opacity="0.35" stroke-width="1.5"/>
   </g>
 </svg>

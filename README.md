@@ -5,12 +5,7 @@
 <!-- Animated Dark Cyber Hero Banner -->
 <img src="./assets/hero-banner.svg" width="100%" alt="Suraj Kumar Singh Banner" />
 
-<br/>
-
-<!-- Animated Interactive Terminal -->
-<img src="./assets/terminal.svg" width="100%" alt="Suraj Kumar Singh Terminal Animation" />
-
-<br/>
+<br/><br/>
 
 <!-- Status Badges -->
 <p>
@@ -32,37 +27,31 @@
 
 # Hi, I'm Suraj Kumar Singh
 
-<table>
-  <tr>
-    <td width="63%" valign="top">
-      <p>
-        <strong>IIT Madras BS in Data Science and Applications</strong><br/>
-        <em>Currently pursuing Diploma Level</em>
-      </p>
-      <p>
-        I'm a Data Science student at IIT Madras with interests in machine learning, backend development, and full-stack applications. My work spans predictive modeling, data analysis, and scalable web applications built with Flask, Vue, Redis, and Celery.
-      </p>
-      <p><strong>Interested in:</strong></p>
-      <ul>
-        <li>Data Science</li>
-        <li>Machine Learning</li>
-        <li>Backend Development</li>
-        <li>Full Stack Development</li>
-      </ul>
-      <p>
-        <img src="https://img.shields.io/badge/Data_Science-0D1117?style=flat-square&logo=pandas&logoColor=00F5D4" alt="Data Science" />
-        <img src="https://img.shields.io/badge/Machine_Learning-0D1117?style=flat-square&logo=scikitlearn&logoColor=FF2E63" alt="Machine Learning" />
-        <img src="https://img.shields.io/badge/Backend_Development-0D1117?style=flat-square&logo=flask&logoColor=00F5D4" alt="Backend Development" />
-        <img src="https://img.shields.io/badge/Full_Stack_Development-0D1117?style=flat-square&logo=vuedotjs&logoColor=FF2E63" alt="Full Stack Development" />
-      </p>
-    </td>
-    <td width="37%" align="center" valign="middle">
-      <img src="https://user-images.githubusercontent.com/74038190/212748830-4c709398-a386-4761-84d7-9e10b98fbe6e.gif" width="100%" alt="Anime Coding Visual" />
-      <br/><br/>
-      <sub><code>DATA SCIENCE &bull; BACKEND &bull; FULL-STACK</code></sub>
-    </td>
-  </tr>
-</table>
+**IIT Madras BS in Data Science and Applications**<br/>
+*Currently pursuing Diploma Level*
+
+I'm a Data Science student at IIT Madras with interests in machine learning, backend development, and full-stack applications. My work spans predictive modeling, data analysis, and scalable web applications built with Flask, Vue, Redis, and Celery.
+
+**Interested in:**
+
+- Data Science
+- Machine Learning
+- Backend Development
+- Full Stack Development
+
+<p>
+  <img src="https://img.shields.io/badge/Data_Science-0D1117?style=flat-square&logo=pandas&logoColor=00F5D4" alt="Data Science" />
+  <img src="https://img.shields.io/badge/Machine_Learning-0D1117?style=flat-square&logo=scikitlearn&logoColor=FF2E63" alt="Machine Learning" />
+  <img src="https://img.shields.io/badge/Backend_Development-0D1117?style=flat-square&logo=flask&logoColor=00F5D4" alt="Backend Development" />
+  <img src="https://img.shields.io/badge/Full_Stack_Development-0D1117?style=flat-square&logo=vuedotjs&logoColor=FF2E63" alt="Full Stack Development" />
+</p>
+
+<br/>
+
+<!-- Animated Interactive Terminal -->
+<div align="center">
+  <img src="./assets/terminal.svg" width="100%" alt="Suraj Kumar Singh Terminal Animation" />
+</div>
 
 <!-- Animated Neon Divider -->
 <p align="center">
