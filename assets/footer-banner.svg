@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 96" width="100%" height="96" role="img" aria-label="Open to Internships and Project Collaborations">
+  <defs>
+    <linearGradient id="footBg" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#07090F"/>
+      <stop offset="50%" stop-color="#190A16"/>
+      <stop offset="100%" stop-color="#07090F"/>
+    </linearGradient>
+    <linearGradient id="footLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00F5D4" stop-opacity="0"/>
+      <stop offset="30%" stop-color="#FF2E63" stop-opacity="0.95"/>
+      <stop offset="70%" stop-color="#00F5D4" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#FF2E63" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <style>
+    .foot-text {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 14px;
+      font-weight: 700;
+      letter-spacing: 3px;
+      fill: #E2E8F0;
+    }
+    .dot-pulse {
+      animation: pulseDot 2.4s ease-in-out infinite;
+    }
+    @keyframes pulseDot {
+      0%, 100% { opacity: 0.4; }
+      50% { opacity: 1; }
+    }
+  </style>
+
+  <rect width="1200" height="96" rx="12" fill="url(#footBg)"/>
+  <rect x="1" y="1" width="1198" height="94" rx="12" fill="none" stroke="#FF2E63" stroke-opacity="0.3" stroke-width="1.2"/>
+  <rect x="90" y="16" width="1020" height="2" fill="url(#footLine)"/>
+
+  <polyline points="22,36 22,18 46,18" fill="none" stroke="#00F5D4" stroke-width="1.8" opacity="0.8"/>
+  <polyline points="1154,18 1178,18 1178,36" fill="none" stroke="#00F5D4" stroke-width="1.8" opacity="0.8"/>
+  <polyline points="22,60 22,78 46,78" fill="none" stroke="#FF2E63" stroke-width="1.8" opacity="0.8"/>
+  <polyline points="1154,78 1178,78 1178,60" fill="none" stroke="#FF2E63" stroke-width="1.8" opacity="0.8"/>
+
+  <circle cx="305" cy="54" r="4" fill="#00F5D4" class="dot-pulse"/>
+  <text x="600" y="59" text-anchor="middle" class="foot-text">OPEN TO INTERNSHIPS &amp; PROJECT COLLABORATIONS</text>
+  <circle cx="895" cy="54" r="4" fill="#FF2E63" class="dot-pulse"/>
+</svg>

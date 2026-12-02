@@ -3,7 +3,7 @@
 <div align="center">
 
 <!-- Animated Dark Cyber Hero Banner -->
-<img src="https://capsule-render.vercel.app/api?type=venom&color=0:090A0F,45:3B0A1E,100:FF2E63&height=230&section=header&text=SURAJ%20KUMAR%20SINGH&fontSize=44&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=IIT%20MADRAS%20BS%20IN%20DATA%20SCIENCE%20%E2%80%A2%20ML%20%26%20FULL-STACK%20DEVELOPER&descAlignY=60&descSize=15&stroke=00F5D4&strokeWidth=1" width="100%" alt="Suraj Kumar Singh Banner" />
+<img src="./assets/hero-banner.svg" width="100%" alt="Suraj Kumar Singh Banner" />
 
 <!-- Animated Typing SVG -->
 <a href="https://github.com/25F2003704">
@@ -292,5 +292,5 @@
 
 <!-- Cyber Footer Wave -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF2E63,55:3B0A1E,100:090A0F&height=110&section=footer&text=OPEN%20TO%20INTERNSHIPS%20%26%20PROJECT%20COLLABORATIONS&fontSize=15&fontColor=FFFFFF&fontAlignY=68" width="100%" alt="Footer Banner" />
+  <img src="./assets/footer-banner.svg" width="100%" alt="Footer Banner" />
 </div>
