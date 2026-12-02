@@ -119,7 +119,7 @@
     <text x="38" y="150" class="mono code">surrogate = <tspan class="fn">GradientBoostingRegressor</tspan>(random_state=42)</text>
     <text x="38" y="172" class="mono code">cv = <tspan class="fn">GroupKFold</tspan>(n_splits=5)  <tspan class="cm"># grouped by 6-species roster</tspan></text>
     <text x="38" y="196" class="mono code"><tspan class="kw">def</tspan> <tspan class="fn">choose_move</tspan>(obs):  <tspan class="cm"># standalone pure-stdlib policy</tspan></text>
-    <text x="38" y="218" class="mono code">    probs = opp_model.<tspan class="fn">filter_known</tspan>(obs[<tspan class="str">"opponent_active"</span>])</text>
+    <text x="38" y="218" class="mono code">    probs = opp_model.<tspan class="fn">filter_known</tspan>(obs[<tspan class="str">"opponent_active"</tspan>])</text>
     <text x="38" y="240" class="mono code">    <tspan class="kw">return</tspan> <tspan class="fn">max</tspan>(legal_actions, key=<tspan class="kw">lambda</tspan> a: <tspan class="fn">score</tspan>(a, probs))</text>
     <text x="38" y="274" class="mono cm"># Spearman rho = 0.8791 | 964/1,000 public wins</text>
   </g>
