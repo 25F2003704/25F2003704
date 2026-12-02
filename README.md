@@ -203,9 +203,14 @@ I'm a Data Science student at IIT Madras with interests in machine learning, bac
 
 <table>
   <tr>
-    <td width="50%" valign="top">
-      <h3 align="center">1. Placement Portal Application V2</h3>
-      <p align="center">
+    <td width="55%" align="center" valign="middle">
+      <a href="https://github.com/25F2003704/placement-portal-application-v2.1">
+        <img src="./assets/project-portal-v2.svg" width="100%" alt="Placement Portal Application V2 Showcase" />
+      </a>
+    </td>
+    <td width="45%" valign="middle">
+      <h3>1. Placement Portal Application V2</h3>
+      <p>
         <img src="https://img.shields.io/badge/FULL_STACK-FLASK_%2B_VUE-FF2E63?style=flat-square" alt="Full Stack" />
         <img src="https://img.shields.io/badge/ASYNC-REDIS_%2B_CELERY-00F5D4?style=flat-square&labelColor=0D1117" alt="Redis Celery" />
       </p>
@@ -213,17 +218,25 @@ I'm a Data Science student at IIT Madras with interests in machine learning, bac
         Full-stack campus placement management system with Admin, Company, and Student dashboards, JWT authentication, Redis API caching, asynchronous CSV exports, and scheduled Celery email reports.
       </p>
       <p>
-        <strong>Technologies:</strong> <code>Flask</code> &bull; <code>SQLAlchemy</code> &bull; <code>JWT</code> &bull; <code>Redis</code> &bull; <code>Celery</code> &bull; <code>SQLite</code> &bull; <code>Vue.js</code> &bull; <code>Bootstrap</code>
+        <strong>Technologies:</strong><br/>
+        <code>Flask</code> &bull; <code>SQLAlchemy</code> &bull; <code>JWT</code> &bull; <code>Redis</code> &bull; <code>Celery</code> &bull; <code>SQLite</code> &bull; <code>Vue.js</code> &bull; <code>Bootstrap</code>
       </p>
-      <p align="center">
+      <p>
         <a href="https://github.com/25F2003704/placement-portal-application-v2.1">
           <img src="https://img.shields.io/badge/Repository-placement--portal--application--v2-FF2E63?style=for-the-badge&logo=github&logoColor=white" alt="Placement Portal V2 Repo" />
         </a>
       </p>
     </td>
-    <td width="50%" valign="top">
-      <h3 align="center">2. Galaxy Destroyers Cynthia Gauntlet</h3>
-      <p align="center">
+  </tr>
+  <tr>
+    <td width="55%" align="center" valign="middle">
+      <a href="https://github.com/25F2003704/Galaxy-Destroyers-Cynthia-Gauntlet">
+        <img src="./assets/project-cynthia.svg" width="100%" alt="Galaxy Destroyers Cynthia Gauntlet Showcase" />
+      </a>
+    </td>
+    <td width="45%" valign="middle">
+      <h3>2. Galaxy Destroyers Cynthia Gauntlet</h3>
+      <p>
         <img src="https://img.shields.io/badge/AI_%26_ML-CYNTHIA'S_GAUNTLET_2026-FF2E63?style=flat-square" alt="Cynthia Gauntlet" />
         <img src="https://img.shields.io/badge/LOCAL_WIN_RATE-96.4%25_PUBLIC_%7C_96.8%25_CANONICAL-00F5D4?style=flat-square&labelColor=0D1117" alt="Win Rate" />
       </p>
@@ -231,9 +244,10 @@ I'm a Data Science student at IIT Madras with interests in machine learning, bac
         Battle AI and team optimization pipeline built for Cynthia's Gauntlet 2026 at IIT Madras, pairing scikit-learn surrogate models with a standalone pure-Python battle policy.
       </p>
       <p>
-        <strong>Technologies:</strong> <code>Python</code> &bull; <code>NumPy</code> &bull; <code>SciPy</code> &bull; <code>Scikit-learn</code> &bull; <code>Matplotlib</code> &bull; <code>SQLite</code>
+        <strong>Technologies:</strong><br/>
+        <code>Python</code> &bull; <code>NumPy</code> &bull; <code>SciPy</code> &bull; <code>Scikit-learn</code> &bull; <code>Matplotlib</code> &bull; <code>SQLite</code>
       </p>
-      <p align="center">
+      <p>
         <a href="https://github.com/25F2003704/Galaxy-Destroyers-Cynthia-Gauntlet">
           <img src="https://img.shields.io/badge/Repository-Galaxy--Destroyers--Cynthia--Gauntlet-FF2E63?style=for-the-badge&logo=github&logoColor=white" alt="Galaxy Destroyers Repo" />
         </a>
@@ -241,9 +255,14 @@ I'm a Data Science student at IIT Madras with interests in machine learning, bac
     </td>
   </tr>
   <tr>
-    <td colspan="2" valign="top">
-      <h3 align="center">3. Placement Portal</h3>
-      <p align="center">
+    <td width="55%" align="center" valign="middle">
+      <a href="https://github.com/25F2003704/placement-portal">
+        <img src="./assets/project-portal-v1.svg" width="100%" alt="Placement Portal Showcase" />
+      </a>
+    </td>
+    <td width="45%" valign="middle">
+      <h3>3. Placement Portal</h3>
+      <p>
         <img src="https://img.shields.io/badge/WEB_APP-FLASK_%2B_JINJA2-FF2E63?style=flat-square" alt="Flask Jinja2" />
         <img src="https://img.shields.io/badge/DATABASE-SQLITE-00F5D4?style=flat-square&labelColor=0D1117" alt="SQLite" />
       </p>
@@ -251,9 +270,10 @@ I'm a Data Science student at IIT Madras with interests in machine learning, bac
         Server-rendered Flask placement portal supporting student and company registration, admin approvals, placement drive management, resume uploads, and application tracking.
       </p>
       <p>
-        <strong>Technologies:</strong> <code>Python</code> &bull; <code>Flask</code> &bull; <code>SQLite</code> &bull; <code>Jinja2</code> &bull; <code>HTML</code> &bull; <code>Bootstrap</code> &bull; <code>Werkzeug</code>
+        <strong>Technologies:</strong><br/>
+        <code>Python</code> &bull; <code>Flask</code> &bull; <code>SQLite</code> &bull; <code>Jinja2</code> &bull; <code>HTML</code> &bull; <code>Bootstrap</code> &bull; <code>Werkzeug</code>
       </p>
-      <p align="center">
+      <p>
         <a href="https://github.com/25F2003704/placement-portal">
           <img src="https://img.shields.io/badge/Repository-placement--portal-FF2E63?style=for-the-badge&logo=github&logoColor=white" alt="Placement Portal Repo" />
         </a>

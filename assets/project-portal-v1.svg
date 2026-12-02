@@ -1,0 +1,139 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 320" width="100%" height="320" role="img" aria-label="Placement Portal MAD-I animated showcase">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070A11"/>
+      <stop offset="100%" stop-color="#130A18"/>
+    </linearGradient>
+    <linearGradient id="frame" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00F5D4" stop-opacity="0.7"/>
+      <stop offset="50%" stop-color="#FF2E63" stop-opacity="0.8"/>
+      <stop offset="100%" stop-color="#00F5D4" stop-opacity="0.7"/>
+    </linearGradient>
+  </defs>
+
+  <style>
+    .ui   { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+    .hdr  { font-size: 11.5px; font-weight: 700; fill: #E2E8F0; }
+    .pill-txt { font-size: 10px; font-weight: 700; letter-spacing: 0.8px; }
+    .box-t { font-size: 11px; font-weight: 700; fill: #00F5D4; }
+    .box-s { font-size: 10px; fill: #CBD5E1; }
+    .code  { font-size: 11.5px; fill: #E2E8F0; }
+    .kw    { fill: #FF2E63; font-weight: 600; }
+    .fn    { fill: #FACC15; }
+    .str   { fill: #00F5D4; }
+    .cm    { fill: #64748B; }
+    .cat   { font-size: 10.5px; font-weight: 700; fill: #FF2E63; letter-spacing: 1px; }
+    .tag   { font-size: 11px; font-weight: 600; fill: #E2E8F0; }
+
+    .sc1 { opacity: 0; animation: s1anim 7.5s ease-in-out infinite; }
+    .sc2 { opacity: 0; animation: s2anim 7.5s ease-in-out infinite; }
+    .sc3 { opacity: 0; animation: s3anim 7.5s ease-in-out infinite; }
+    .ind1 { animation: i1 7.5s linear infinite; }
+    .ind2 { animation: i2 7.5s linear infinite; }
+    .ind3 { animation: i3 7.5s linear infinite; }
+
+    @keyframes s1anim {
+      0%, 2% { opacity: 0; transform: translateY(6px); }
+      6%, 30% { opacity: 1; transform: translateY(0); }
+      34%, 100% { opacity: 0; transform: translateY(-6px); }
+    }
+    @keyframes s2anim {
+      0%, 33% { opacity: 0; transform: translateY(6px); }
+      37%, 63% { opacity: 1; transform: translateY(0); }
+      67%, 100% { opacity: 0; transform: translateY(-6px); }
+    }
+    @keyframes s3anim {
+      0%, 66% { opacity: 0; transform: translateY(6px); }
+      70%, 96% { opacity: 1; transform: translateY(0); }
+      100% { opacity: 0; transform: translateY(-6px); }
+    }
+    @keyframes i1 { 0%, 33% { fill: #FF2E63; } 34%, 100% { fill: #1E293B; } }
+    @keyframes i2 { 0%, 33% { fill: #1E293B; } 34%, 66% { fill: #FF2E63; } 67%, 100% { fill: #1E293B; } }
+    @keyframes i3 { 0%, 66% { fill: #1E293B; } 67%, 100% { fill: #FF2E63; } }
+  </style>
+
+  <!-- Window Frame -->
+  <rect x="2" y="2" width="556" height="316" rx="12" fill="url(#bg)" stroke="url(#frame)" stroke-width="1.5"/>
+  <path d="M 2 14 Q 2 2 14 2 L 546 2 Q 558 2 558 14 L 558 38 L 2 38 Z" fill="#0D121C"/>
+  <line x1="2" y1="38" x2="558" y2="38" stroke="#1E293B" stroke-width="1"/>
+  <circle cx="20" cy="20" r="5" fill="#FF2E63"/>
+  <circle cx="36" cy="20" r="5" fill="#FACC15"/>
+  <circle cx="52" cy="20" r="5" fill="#00F5D4"/>
+  <text x="72" y="24" class="mono hdr">placement-portal</text>
+
+  <!-- Phase Pills -->
+  <rect x="330" y="10" width="66" height="20" rx="5" class="ind1"/>
+  <text x="363" y="23.5" text-anchor="middle" class="mono pill-txt" fill="#FFFFFF">01 RUN</text>
+  <rect x="402" y="10" width="68" height="20" rx="5" class="ind2"/>
+  <text x="436" y="23.5" text-anchor="middle" class="mono pill-txt" fill="#FFFFFF">02 CODE</text>
+  <rect x="476" y="10" width="70" height="20" rx="5" class="ind3"/>
+  <text x="511" y="23.5" text-anchor="middle" class="mono pill-txt" fill="#FFFFFF">03 STACK</text>
+
+  <!-- SCENE 1: WORKFLOW -->
+  <g class="sc1">
+    <text x="24" y="64" class="mono" font-size="11" font-weight="700" fill="#00F5D4">// SERVER-RENDERED RECRUITMENT FLOW</text>
+
+    <rect x="24" y="82" width="150" height="58" rx="8" fill="#0D1320" stroke="#00F5D4" stroke-opacity="0.55"/>
+    <text x="99" y="104" text-anchor="middle" class="mono box-t">JINJA2 + HTML</text>
+    <text x="99" y="122" text-anchor="middle" class="ui box-s">Bootstrap 5 Views</text>
+
+    <line x1="174" y1="111" x2="204" y2="111" stroke="#FF2E63" stroke-width="2"/>
+    <polygon points="204,107 212,111 204,115" fill="#FF2E63"/>
+
+    <rect x="212" y="82" width="150" height="58" rx="8" fill="#0D1320" stroke="#FF2E63" stroke-opacity="0.65"/>
+    <text x="287" y="104" text-anchor="middle" class="mono box-t" fill="#FF2E63">FLASK SESSION</text>
+    <text x="287" y="122" text-anchor="middle" class="ui box-s">Role Routes &amp; Auth</text>
+
+    <line x1="362" y1="111" x2="392" y2="111" stroke="#00F5D4" stroke-width="2"/>
+    <polygon points="392,107 400,111 392,115" fill="#00F5D4"/>
+
+    <rect x="400" y="82" width="136" height="58" rx="8" fill="#0D1320" stroke="#00F5D4" stroke-opacity="0.55"/>
+    <text x="468" y="104" text-anchor="middle" class="mono box-t">SQLITE3 DB</text>
+    <text x="468" y="122" text-anchor="middle" class="ui box-s">Users, Drives, Apps</text>
+
+    <rect x="24" y="160" width="512" height="56" rx="8" fill="#0A101B" stroke="#1E293B"/>
+    <text x="40" y="183" class="mono" font-size="11" font-weight="700" fill="#FACC15">CORE PORTAL MODULES</text>
+    <text x="40" y="202" class="mono" font-size="11" fill="#CBD5E1">▶ Company Approval &amp; Blacklist   ▶ Resume Uploads   ▶ Drive Tracking</text>
+
+    <rect x="24" y="234" width="512" height="62" rx="8" fill="#06080E" stroke="#FF2E63" stroke-opacity="0.35"/>
+    <text x="38" y="257" class="mono" font-size="11.5" fill="#00F5D4">[302 REDIRECT] POST /login -&gt; /student | /company | /admin</text>
+    <text x="38" y="279" class="mono" font-size="11.5" fill="#CBD5E1">[SAVED] secure_filename(resume.pdf) -&gt; uploads/</text>
+  </g>
+
+  <!-- SCENE 2: CODE -->
+  <g class="sc2">
+    <text x="24" y="64" class="mono" font-size="11" font-weight="700" fill="#FF2E63">// app.py</text>
+    <rect x="24" y="78" width="512" height="218" rx="8" fill="#06080E" stroke="#1E293B"/>
+    <text x="38" y="104" class="mono code"><tspan class="fn">@app.route</tspan>(<tspan class="str">"/login"</tspan>, methods=[<tspan class="str">"POST"</tspan>, <tspan class="str">"GET"</tspan>])</text>
+    <text x="38" y="126" class="mono code"><tspan class="kw">def</tspan> <tspan class="fn">login</tspan>():</text>
+    <text x="38" y="148" class="mono code">    conn = sqlite3.<tspan class="fn">connect</tspan>(<tspan class="str">"database.sqlite3"</tspan>)</text>
+    <text x="38" y="170" class="mono code">    session[<tspan class="str">"user_id"</tspan>] = user[0]</text>
+    <text x="38" y="192" class="mono code">    session[<tspan class="str">"role"</tspan>] = user[6]</text>
+    <text x="38" y="214" class="mono code">    <tspan class="kw">return</tspan> <tspan class="fn">redirect</tspan>(f<tspan class="str">"/{user[6]}"</tspan>)</text>
+    <text x="38" y="246" class="mono code">filename = <tspan class="fn">secure_filename</tspan>(file.filename)</text>
+    <text x="38" y="278" class="mono cm"># Session-based auth + sqlite3 + Werkzeug uploads</text>
+  </g>
+
+  <!-- SCENE 3: TECH STACK -->
+  <g class="sc3">
+    <text x="24" y="64" class="mono" font-size="11" font-weight="700" fill="#00F5D4">// IMPLEMENTED TECH STACK</text>
+
+    <rect x="24" y="80" width="248" height="98" rx="8" fill="#0D1320" stroke="#FF2E63" stroke-opacity="0.5"/>
+    <text x="38" y="102" class="mono cat">BACKEND &amp; SECURITY</text>
+    <text x="38" y="125" class="mono tag">• Python &amp; Flask</text>
+    <text x="38" y="145" class="mono tag">• Flask Sessions</text>
+    <text x="38" y="165" class="mono tag">• Werkzeug (secure_filename)</text>
+
+    <rect x="288" y="80" width="248" height="98" rx="8" fill="#0D1320" stroke="#00F5D4" stroke-opacity="0.5"/>
+    <text x="302" y="102" class="mono cat" fill="#00F5D4">FRONTEND TEMPLATES</text>
+    <text x="302" y="125" class="mono tag">• Jinja2 Templates</text>
+    <text x="302" y="145" class="mono tag">• HTML5</text>
+    <text x="302" y="165" class="mono tag">• Bootstrap 5</text>
+
+    <rect x="24" y="194" width="512" height="102" rx="8" fill="#0D1320" stroke="#1E293B"/>
+    <text x="38" y="218" class="mono cat">DATABASE LAYER</text>
+    <text x="38" y="242" class="mono tag">• SQLite (sqlite3) — users, drive, and applications tables</text>
+    <text x="38" y="266" class="mono tag">• File Storage — Allowed PDF/Image resume validation</text>
+  </g>
+</svg>
