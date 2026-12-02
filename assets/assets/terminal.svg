@@ -1,0 +1,161 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 315" width="100%" height="315" role="img" aria-label="Suraj Kumar Singh Interactive Terminal Profile">
+  <defs>
+    <linearGradient id="termBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#080B12"/>
+      <stop offset="100%" stop-color="#110B18"/>
+    </linearGradient>
+    <linearGradient id="topBar" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#111827"/>
+      <stop offset="100%" stop-color="#1F1224"/>
+    </linearGradient>
+    <linearGradient id="borderGlow" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00F5D4" stop-opacity="0.7"/>
+      <stop offset="50%" stop-color="#FF2E63" stop-opacity="0.8"/>
+      <stop offset="100%" stop-color="#00F5D4" stop-opacity="0.7"/>
+    </linearGradient>
+
+    <!-- Sequential Line Reveal ClipPaths (14s loop) -->
+    <clipPath id="clip-c1">
+      <rect x="28" y="64" width="0" height="26">
+        <animate attributeName="width" values="0;1040;1040;0" keyTimes="0;0.08;0.94;1" dur="14s" repeatCount="indefinite"/>
+      </rect>
+    </clipPath>
+    <clipPath id="clip-o1">
+      <rect x="28" y="88" width="0" height="26">
+        <animate attributeName="width" values="0;0;1040;1040;0" keyTimes="0;0.08;0.17;0.94;1" dur="14s" repeatCount="indefinite"/>
+      </rect>
+    </clipPath>
+
+    <clipPath id="clip-c2">
+      <rect x="28" y="118" width="0" height="26">
+        <animate attributeName="width" values="0;0;1040;1040;0" keyTimes="0;0.18;0.26;0.94;1" dur="14s" repeatCount="indefinite"/>
+      </rect>
+    </clipPath>
+    <clipPath id="clip-o2">
+      <rect x="28" y="142" width="0" height="26">
+        <animate attributeName="width" values="0;0;1040;1040;0" keyTimes="0;0.26;0.35;0.94;1" dur="14s" repeatCount="indefinite"/>
+      </rect>
+    </clipPath>
+
+    <clipPath id="clip-c3">
+      <rect x="28" y="172" width="0" height="26">
+        <animate attributeName="width" values="0;0;1040;1040;0" keyTimes="0;0.36;0.44;0.94;1" dur="14s" repeatCount="indefinite"/>
+      </rect>
+    </clipPath>
+    <clipPath id="clip-o3">
+      <rect x="28" y="196" width="0" height="26">
+        <animate attributeName="width" values="0;0;1040;1040;0" keyTimes="0;0.44;0.54;0.94;1" dur="14s" repeatCount="indefinite"/>
+      </rect>
+    </clipPath>
+
+    <clipPath id="clip-c4">
+      <rect x="28" y="226" width="0" height="26">
+        <animate attributeName="width" values="0;0;1040;1040;0" keyTimes="0;0.55;0.63;0.94;1" dur="14s" repeatCount="indefinite"/>
+      </rect>
+    </clipPath>
+    <clipPath id="clip-o4">
+      <rect x="28" y="250" width="0" height="28">
+        <animate attributeName="width" values="0;0;1040;1040;0" keyTimes="0;0.63;0.74;0.94;1" dur="14s" repeatCount="indefinite"/>
+      </rect>
+    </clipPath>
+  </defs>
+
+  <style>
+    .win-title {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 13px;
+      font-weight: 600;
+      fill: #94A3B8;
+    }
+    .prompt {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 14.5px;
+      font-weight: 700;
+      fill: #00F5D4;
+    }
+    .cmd {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 14.5px;
+      font-weight: 600;
+      fill: #F8FAFC;
+    }
+    .out-pink {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 14px;
+      font-weight: 600;
+      fill: #FF2E63;
+    }
+    .out-text {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 14px;
+      fill: #CBD5E1;
+    }
+    .out-cyan {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 14px;
+      font-weight: 700;
+      fill: #00F5D4;
+    }
+    .cursor {
+      fill: #00F5D4;
+      animation: blink 1s step-end infinite;
+    }
+    @keyframes blink {
+      0%, 49% { opacity: 1; }
+      50%, 100% { opacity: 0; }
+    }
+  </style>
+
+  <!-- Terminal Window Frame -->
+  <rect x="2" y="2" width="1096" height="311" rx="12" fill="url(#termBg)" stroke="url(#borderGlow)" stroke-width="1.6"/>
+
+  <!-- Title Bar -->
+  <path d="M 2 14 Q 2 2 14 2 L 1086 2 Q 1098 2 1098 14 L 1098 44 L 2 44 Z" fill="url(#topBar)"/>
+  <line x1="2" y1="44" x2="1098" y2="44" stroke="#1E293B" stroke-width="1"/>
+
+  <!-- Traffic Light Buttons -->
+  <circle cx="24" cy="23" r="6" fill="#FF2E63"/>
+  <circle cx="44" cy="23" r="6" fill="#FACC15"/>
+  <circle cx="64" cy="23" r="6" fill="#00F5D4"/>
+
+  <!-- Terminal Window Title -->
+  <text x="550" y="28" text-anchor="middle" class="win-title">suraj@iitm-ds: ~/25F2003704 — zsh</text>
+
+  <!-- Line 1: whoami -->
+  <g clip-path="url(#clip-c1)">
+    <text x="28" y="82" class="prompt">suraj@iitm:~$ <tspan class="cmd">whoami</tspan></text>
+  </g>
+  <g clip-path="url(#clip-o1)">
+    <text x="28" y="106" class="out-pink">Suraj Kumar Singh <tspan class="out-text">| IIT Madras BS in Data Science &amp; Applications (Diploma Level)</tspan></text>
+  </g>
+
+  <!-- Line 2: focus -->
+  <g clip-path="url(#clip-c2)">
+    <text x="28" y="136" class="prompt">suraj@iitm:~$ <tspan class="cmd">cat focus.txt</tspan></text>
+  </g>
+  <g clip-path="url(#clip-o2)">
+    <text x="28" y="160" class="out-text">Machine Learning  •  Data Science  •  Backend Development  •  Full-Stack Apps</text>
+  </g>
+
+  <!-- Line 3: hobbies & building -->
+  <g clip-path="url(#clip-c3)">
+    <text x="28" y="190" class="prompt">suraj@iitm:~$ <tspan class="cmd">cat hobbies.txt</tspan></text>
+  </g>
+  <g clip-path="url(#clip-o3)">
+    <text x="28" y="214" class="out-text">Predictive Modeling  •  Game &amp; Battle AI  •  Flask &amp; Vue APIs  •  Linux &amp; System Design</text>
+  </g>
+
+  <!-- Line 4: status -->
+  <g clip-path="url(#clip-c4)">
+    <text x="28" y="244" class="prompt">suraj@iitm:~$ <tspan class="cmd">./status.sh</tspan></text>
+  </g>
+  <g clip-path="url(#clip-o4)">
+    <text x="28" y="268" class="out-cyan">[ONLINE] <tspan class="out-text">Open to Internships &amp; Project Collaborations</tspan></text>
+  </g>
+
+  <!-- Bottom Active Prompt with Blinking Cursor -->
+  <text x="28" y="297" class="prompt">suraj@iitm:~$ </text>
+  <rect x="148" y="284" width="9" height="16" rx="1" class="cursor">
+    <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.74;0.75;0.94;1" dur="14s" repeatCount="indefinite"/>
+  </rect>
+</svg>
